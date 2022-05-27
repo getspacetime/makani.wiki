@@ -26,3 +26,19 @@ public enum Size
   Large,
 }
 ```
+
+### Option 1: Use `@apply` to create custom classes
+
+* Use `@apply` to combine Tailwind classes into custom CSS
+* Add a [Parameter] that allows the caller of the component to pass in their own Tailwind classes, effectively overriding the built-in style
+
+**Pros**
+* Provides default styling to components
+* Easy adoption, familiar pattern for those used to other libraries such as Bootstrap
+
+**Cons**
+* See note below from Tailwind Documentation.
+
+> Use Tailwind’s utilities directly in your markup the way they are intended to be used, and don’t abuse the @apply feature to do things like this > and you will have a much better experience.
+
+[Tailwind docs for @apply](https://tailwindcss.com/docs/reusing-styles#extracting-classes-with-apply)
