@@ -13,3 +13,13 @@ public enum Color
   // etc
 }
 ```
+
+For sizing, many libraries provide an enum such as `Size`
+```csharp
+public enum Size
+{
+  Small,
+  Medium,
+  Large,
+}
+```
