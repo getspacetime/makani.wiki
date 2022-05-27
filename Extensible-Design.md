@@ -32,11 +32,36 @@ public enum Size
 * Use `@apply` to combine Tailwind classes into custom CSS
 * Add a [Parameter] that allows the caller of the component to pass in their own Tailwind classes, effectively overriding the built-in style
 
+**Example**
+```razor
+<button class="@Tailwind">@ChildContent</button>
+
+@code {
+    [Parameter]
+    public string Tailwind { get; set; } = "inline-flex items-center bg-gray-800 border-0 py-1 px-3 focus:outline-none hover:bg-gray-700 rounded text-base mt-4 md:mt-0";
+
+    [Parameter]
+    public RenderFragment? ChildContent { get; set; }
+}
+```
+
+```razor
+<!-- No style changes -->
+<MakaniButton>Default Button</MakaniButton>
+
+<!-- Overwrites all default styles -->
+<MakaniButton Tailwind="bg-gray-700">Customized Button</MakaniButton>
+
+<!-- Adds only bg-gray-600 -->
+<MakaniButton Css="bg-gray-600">Default Button with Additional Styling</MakaniButton>
+```
+
 **Pros**
 * Provides default styling to components
 * Easy adoption, familiar pattern for those used to other libraries such as Bootstrap
 
 **Cons**
+* Significantly changing styling may require copying styles. _could be ok_
 * See note below from Tailwind Documentation.
 
 > Use Tailwind’s utilities directly in your markup the way they are intended to be used, and don’t abuse the @apply feature to do things like this > and you will have a much better experience.
