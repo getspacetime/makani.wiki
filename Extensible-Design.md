@@ -35,12 +35,25 @@ public enum Size
 * Add a `[Parameter]` that allows the caller of the component to pass in their own Tailwind classes, effectively overriding the built-in style
 
 **Example**
+
+```css
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .btn-default {
+    @apply inline-flex items-center bg-gray-800 border-0 py-1 px-3 focus:outline-none hover:bg-gray-700 rounded text-base mt-4 md:mt-0;
+  }
+}
+```
+
 ```razor
 <button class="@Tailwind">@ChildContent</button>
 
 @code {
     [Parameter]
-    public string Tailwind { get; set; } = "inline-flex items-center bg-gray-800 border-0 py-1 px-3 focus:outline-none hover:bg-gray-700 rounded text-base mt-4 md:mt-0";
+    public string Tailwind { get; set; } = "btn-default";
 
     [Parameter]
     public RenderFragment? ChildContent { get; set; }
@@ -71,3 +84,35 @@ public enum Size
 [Tailwind docs for @apply](https://tailwindcss.com/docs/reusing-styles#extracting-classes-with-apply)
 
 ### Option 2: Option 1 + support overriding `@apply` styles with user's `@apply` files
+
+### Option 3: Add Tailwind classes, no `@apply`
+
+**Example**
+```razor
+<button class="@Tailwind">@ChildContent</button>
+
+@code {
+    [Parameter]
+    public string Tailwind { get; set; } = "inline-flex items-center bg-gray-800 border-0 py-1 px-3 focus:outline-none hover:bg-gray-700 rounded text-base mt-4 md:mt-0";
+
+    [Parameter]
+    public RenderFragment? ChildContent { get; set; }
+}
+```
+
+```razor
+<!-- No style changes -->
+<MakaniButton>Default Button</MakaniButton>
+
+<!-- Overwrites all default styles -->
+<MakaniButton Tailwind="bg-gray-700">Customized Button</MakaniButton>
+
+<!-- Adds only bg-gray-600 -->
+<MakaniButton Css="bg-gray-600">Default Button with Additional Styling</MakaniButton>
+```
+
+**Pros**
+* Less complexity with Makani project structure
+
+**Cons**
+* Potentially harder for community to customize?
