@@ -68,4 +68,4 @@ public enum Size
 
 [Tailwind docs for @apply](https://tailwindcss.com/docs/reusing-styles#extracting-classes-with-apply)
 
-### Option 2: build on Option 1, but allow users to override built-in `@apply` styles with their own `@apply` files
+### Option 2: Option 1 + support overriding `@apply` styles with user's `@apply` files
