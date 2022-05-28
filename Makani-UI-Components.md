@@ -26,5 +26,3 @@
 | Table |  |  |  |  |
 | Pagination |  |  |  |  |
 | List |  |  |  |  |
-| Select|  |  |  |  |
-| Entry |  |  |  |  |
