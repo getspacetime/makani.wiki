@@ -57,6 +57,18 @@ public enum Size
 
     [Parameter]
     public RenderFragment? ChildContent { get; set; }
+
+    private string GetTailwind()
+    {
+        switch (ButtonType) 
+        {
+            case ButtonType.Default 
+            {
+                return "btn-default";
+            }
+            // ... 
+        }
+    }
 }
 ```
 
@@ -93,10 +105,25 @@ public enum Size
 
 @code {
     [Parameter]
-    public string Tailwind { get; set; } = "inline-flex items-center bg-gray-800 border-0 py-1 px-3 focus:outline-none hover:bg-gray-700 rounded text-base mt-4 md:mt-0";
+    public ButtonType ButtonType { get; set; } = ButtonType.Default;
+
+    [Parameter]
+    public string Tailwind { get; set; } = GetTailwind();
 
     [Parameter]
     public RenderFragment? ChildContent { get; set; }
+
+    private string GetTailwind()
+    {
+        switch (ButtonType) 
+        {
+            case ButtonType.Default 
+            {
+                return "inline-flex items-center bg-gray-800 border-0 py-1 px-3 focus:outline-none hover:bg-gray-700 rounded text-base mt-4 md:mt-0";
+            }
+            // ... 
+        }
+    }
 }
 ```
 
