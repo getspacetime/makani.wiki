@@ -113,6 +113,7 @@ public enum Size
 
 **Pros**
 * Less complexity with Makani project structure
+* Smaller CSS bundle
 
 **Cons**
 * Potentially harder for community to customize?
