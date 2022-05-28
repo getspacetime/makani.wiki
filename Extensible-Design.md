@@ -27,6 +27,8 @@ public enum Size
 }
 ```
 
+## Design Choices
+
 ### Option 1: Use `@apply` to create custom classes
 
 * Use `@apply` to combine Tailwind classes into custom CSS
