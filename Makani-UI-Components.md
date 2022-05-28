@@ -5,9 +5,26 @@
 | Button  | ✅ | ✅ | ✅ | ✅ |
 | Tabs |  |  |  |  |
 | Modal |  |  |  |  |
-| Switch |  |  |  |  |
+| Dialog |  |  |  |  |
 | Dropdown |  |  |  |  |
-| Radio |  |  |  |  |
-| Entry |  |  |  |  |
 | Header |  |  |  |  |
 | Card |  |  |  |  |
+| Badge |  |  |  |  |
+
+# Form Components
+| Component  | Windows | Mac | Android | iOS |
+| :---         |     :---:      |     :---:      |     :---:      |     :---:      |
+| Switch |  |  |  |  |
+| Checkbox |  |  |  |  |
+| Radio |  |  |  |  |
+| Select|  |  |  |  |
+| Entry |  |  |  |  |
+
+# Data Components
+| Component  | Windows | Mac | Android | iOS |
+| :---         |     :---:      |     :---:      |     :---:      |     :---:      |
+| Table |  |  |  |  |
+| Pagination |  |  |  |  |
+| List |  |  |  |  |
+| Select|  |  |  |  |
+| Entry |  |  |  |  |
