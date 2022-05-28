@@ -32,7 +32,7 @@ public enum Size
 ### Option 1: Use `@apply` to create custom classes
 
 * Use `@apply` to combine Tailwind classes into custom CSS
-* Add a [Parameter] that allows the caller of the component to pass in their own Tailwind classes, effectively overriding the built-in style
+* Add a `[Parameter]` that allows the caller of the component to pass in their own Tailwind classes, effectively overriding the built-in style
 
 **Example**
 ```razor
