@@ -67,3 +67,5 @@ public enum Size
 > Use Tailwind’s utilities directly in your markup the way they are intended to be used, and don’t abuse the @apply feature to do things like this > and you will have a much better experience.
 
 [Tailwind docs for @apply](https://tailwindcss.com/docs/reusing-styles#extracting-classes-with-apply)
+
+### Option 2: build on Option 1, but allow users to override built-in `@apply` styles with their own `@apply` files
