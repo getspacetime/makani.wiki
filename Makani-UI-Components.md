@@ -17,6 +17,14 @@
 | Syntax Highlighter | ✅ | ✅ |  |  |
 | Grid Splitter |  |  |  |  |
 
+# Display Components
+| Component  | Windows | Mac | Android | iOS |
+| :---         |     :---:      |     :---:      |     :---:      |     :---:      |
+| Typography | ✅ | ✅ | ✅ | ✅ |
+| Table |  |  |  |  |
+| Pagination |  |  |  |  |
+| List |  |  |  |  |
+
 # Form Components
 | Component  | Windows | Mac | Android | iOS |
 | :---         |     :---:      |     :---:      |     :---:      |     :---:      |
@@ -25,11 +33,3 @@
 | Radio |  |  |  |  |
 | Select|  |  |  |  |
 | Entry |  |  |  |  |
-
-# Display Components
-| Component  | Windows | Mac | Android | iOS |
-| :---         |     :---:      |     :---:      |     :---:      |     :---:      |
-| Typography | ✅ | ✅ | ✅ | ✅ |
-| Table |  |  |  |  |
-| Pagination |  |  |  |  |
-| List |  |  |  |  |
