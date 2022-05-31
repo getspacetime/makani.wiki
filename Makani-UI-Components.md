@@ -26,9 +26,10 @@
 | Select|  |  |  |  |
 | Entry |  |  |  |  |
 
-# Data Components
+# Display Components
 | Component  | Windows | Mac | Android | iOS |
 | :---         |     :---:      |     :---:      |     :---:      |     :---:      |
+| Typography | ✅ | ✅ | ✅ | ✅ |
 | Table |  |  |  |  |
 | Pagination |  |  |  |  |
 | List |  |  |  |  |
