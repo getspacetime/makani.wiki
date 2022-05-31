@@ -11,6 +11,12 @@
 | Card |  |  |  |  |
 | Badge |  |  |  |  |
 
+# Advanced Components
+| Component  | Windows | Mac | Android | iOS |
+| :---         |     :---:      |     :---:      |     :---:      |     :---:      |
+| Syntax Highlighter | ✅ | ✅ |  |  |
+| Grid Splitter |  |  |  |  |
+
 # Form Components
 | Component  | Windows | Mac | Android | iOS |
 | :---         |     :---:      |     :---:      |     :---:      |     :---:      |
