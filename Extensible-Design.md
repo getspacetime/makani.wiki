@@ -3,8 +3,14 @@ Provide a default theme, but still allow customization with Tailwind.
 
 ## Use Cases
 1. Use all components out of the box with no customizations required
-1. Use all components out of the box with minor customizations and overrides
-1. Use all components for logic and functionality with an entirely new theme
+2. Use all components with minor customizations and overrides
+3. Use all components with a choice of slightly varied themes based around the core style
+4. Use all components for logic and functionality with an entirely new theme
+
+#1: this use case is fairly straightforward and should not require much outside of choosing a balanced, accessible color scheme.
+#2: this use case is slightly more complicated, due to the question - how can someone easily tweak one or two Tailwind classes without completely re-theming the entire component? 
+#3: this use case may require a dictionary/record type lookup or using `@apply` in Tailwind
+#4: same as #3 
 
 ## Existing Patterns
 
