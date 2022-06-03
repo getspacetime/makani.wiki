@@ -1,6 +1,11 @@
 # Goal
 Provide a default theme, but still allow customization with Tailwind.
 
+## Use Cases
+1. Use all components out of the box with no customizations required
+1. Use all components out of the box with minor customizations and overrides
+1. Use all components for logic and functionality with an entirely new theme
+
 ## Existing Patterns
 
 To modify themes, structures, and sizes many libraries provide an `enum`. What needs to be determined is,
