@@ -21,6 +21,7 @@
 | Component  | Windows | Mac | Android | iOS |
 | :---         |     :---:      |     :---:      |     :---:      |     :---:      |
 | Typography | ✅ | ✅ | ✅ | ✅ |
+| Toasts | ✅ |  |  |  |
 | Table |  |  |  |  |
 | Pagination |  |  |  |  |
 | List |  |  |  |  |
