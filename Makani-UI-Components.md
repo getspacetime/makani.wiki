@@ -3,10 +3,10 @@
 | Component  | Windows | Mac | Android | iOS |
 | :---         |     :---:      |     :---:      |     :---:      |     :---:      |
 | Button  | ✅ | ✅ | ✅ | ✅ |
-| Tabs |  |  |  |  |
+| Tabs | ✅ |  |  |  |
 | Modal |  |  |  |  |
 | Dialog |  |  |  |  |
-| Dropdown |  |  |  |  |
+| Dropdown | ✅ |  |  |  |
 | Header |  |  |  |  |
 | Card |  |  |  |  |
 | Badge |  |  |  |  |
