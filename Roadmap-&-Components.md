@@ -30,7 +30,8 @@ v2 will focus on improving on the existing platform established in v1 and provid
 | Component  | Windows | Mac | Android | iOS |
 | :---         |     :---:      |     :---:      |     :---:      |     :---:      |
 | Syntax Highlighter | ✅ | ✅ |  |  |
-| Grid Splitter |  |  |  |  |
+| Grid Splitter | v2 |  |  |  |
+| Advanced Lists | v2 |  |  |  |
 
 ### Display Components
 | Component  | Windows | Mac | Android | iOS |
@@ -38,8 +39,8 @@ v2 will focus on improving on the existing platform established in v1 and provid
 | Typography | ✅ | ✅ | ✅ | ✅ |
 | Toasts | ✅ |  |  |  |
 | Table | 🚧 |  |  |  |
-| Pagination |  |  |  |  |
-| List |  |  |  |  |
+| Pagination | v1 |  |  |  |
+| List | v1 |  |  |  |
 
 ### Form Components
 | Component  | Windows | Mac | Android | iOS |
