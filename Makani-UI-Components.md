@@ -4,12 +4,12 @@
 | :---         |     :---:      |     :---:      |     :---:      |     :---:      |
 | Button  | ✅ | ✅ | ✅ | ✅ |
 | Tabs | ✅ |  |  |  |
-| Modal |  |  |  |  |
-| Dialog |  |  |  |  |
+| Modal | 🚧 |  |  |  |
+| Dialog | 🚧 |  |  |  |
 | Dropdown | ✅ |  |  |  |
-| Header |  |  |  |  |
-| Card |  |  |  |  |
-| Badge |  |  |  |  |
+| Header | 🚧 |  |  |  |
+| Card | ✅ |  |  |  |
+| Badge | 🚧 |  |  |  |
 
 # Advanced Components
 | Component  | Windows | Mac | Android | iOS |
@@ -22,15 +22,15 @@
 | :---         |     :---:      |     :---:      |     :---:      |     :---:      |
 | Typography | ✅ | ✅ | ✅ | ✅ |
 | Toasts | ✅ |  |  |  |
-| Table |  |  |  |  |
+| Table | 🚧 |  |  |  |
 | Pagination |  |  |  |  |
 | List |  |  |  |  |
 
 # Form Components
 | Component  | Windows | Mac | Android | iOS |
 | :---         |     :---:      |     :---:      |     :---:      |     :---:      |
-| Switch |  |  |  |  |
-| Checkbox |  |  |  |  |
-| Radio |  |  |  |  |
-| Select|  |  |  |  |
-| Entry |  |  |  |  |
+| Switch | 🚧 |  |  |  |
+| Checkbox | 🚧 |  |  |  |
+| Radio | 🚧 |  |  |  |
+| Select | 🚧 |  |  |  |
+| Entry | 🚧 |  |  |  |
