@@ -1,4 +1,9 @@
-# Basic Components
+| Milestone | Description | Status | Target Date |
+| :--- | :--- | :---: | :--- |
+| v1 | | | |
+| v1.1 | | | |
+
+### Basic Components
 
 | Component  | Windows | Mac | Android | iOS |
 | :---         |     :---:      |     :---:      |     :---:      |     :---:      |
@@ -11,13 +16,13 @@
 | Card | ✅ |  |  |  |
 | Badge | 🚧 |  |  |  |
 
-# Advanced Components
+### Advanced Components
 | Component  | Windows | Mac | Android | iOS |
 | :---         |     :---:      |     :---:      |     :---:      |     :---:      |
 | Syntax Highlighter | ✅ | ✅ |  |  |
 | Grid Splitter |  |  |  |  |
 
-# Display Components
+### Display Components
 | Component  | Windows | Mac | Android | iOS |
 | :---         |     :---:      |     :---:      |     :---:      |     :---:      |
 | Typography | ✅ | ✅ | ✅ | ✅ |
@@ -26,7 +31,7 @@
 | Pagination |  |  |  |  |
 | List |  |  |  |  |
 
-# Form Components
+### Form Components
 | Component  | Windows | Mac | Android | iOS |
 | :---         |     :---:      |     :---:      |     :---:      |     :---:      |
 | Switch | 🚧 |  |  |  |
