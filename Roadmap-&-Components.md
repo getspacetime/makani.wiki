@@ -1,7 +1,8 @@
-| Milestone | Description | Status | Target Date |
+| Milestone | Description | Target Date | Status |
 | :--- | :--- | :---: | :--- |
-| v1 | Core components, basic customization | Active | 9/1/2022 |
-| v1.1 | Refinements to customization | Design | 11/1/2022 |
+| v1 | Core components, basic customization | 9/1/2022 | Active |
+| v1.1 | Refinements to customization | 11/1/2022 | Design |
+| v2 | Advanced components | TBD | Proposed |
 
 ### Basic Components
 
