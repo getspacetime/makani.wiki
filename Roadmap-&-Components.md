@@ -18,12 +18,12 @@ v2 will focus on improving on the existing platform established in v1 and provid
 | Component  | Windows | Mac | Android | iOS |
 | :---         |     :---:      |     :---:      |     :---:      |     :---:      |
 | Button  | ✅ | ✅ | ✅ | ✅ |
-| Tabs | ✅ |  |  |  |
+| Tabs | ✅ | ✅  |  |  |
 | Modal | 🚧 |  |  |  |
 | Dialog | 🚧 |  |  |  |
-| Dropdown | ✅ |  |  |  |
+| Dropdown | ✅ | ✅  |  |  |
 | Header | 🚧 |  |  |  |
-| Card | ✅ |  |  |  |
+| Card | ✅ | ✅  |  |  |
 | Badge | 🚧 |  |  |  |
 
 ### Advanced Components
@@ -37,7 +37,7 @@ v2 will focus on improving on the existing platform established in v1 and provid
 | Component  | Windows | Mac | Android | iOS |
 | :---         |     :---:      |     :---:      |     :---:      |     :---:      |
 | Typography | ✅ | ✅ | ✅ | ✅ |
-| Toasts | ✅ |  |  |  |
+| Toasts | ✅ | ✅  |  |  |
 | Table | 🚧 |  |  |  |
 | Pagination | v1 |  |  |  |
 | List | v1 |  |  |  |
