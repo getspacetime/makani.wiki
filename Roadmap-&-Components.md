@@ -11,7 +11,7 @@ v2 will focus on improving on the existing platform established in v1 and provid
 | v1 | Core components, basic customization | 9/1/2022 | Active |
 | v1.1 | Refinements to customization | 11/1/2022 | Design |
 | v2 | Advanced components | TBD | Proposed |
-
+| vN | Basic charts | TBD | Proposed |
 
 ### Basic Components
 
@@ -49,4 +49,11 @@ v2 will focus on improving on the existing platform established in v1 and provid
 | Checkbox | 🚧 |  |  |  |
 | Radio | 🚧 |  |  |  |
 | Select | 🚧 |  |  |  |
-| Entry | 🚧 |  |  |  |
+| TextField | 🚧 |  |  |  |
+
+### Charts
+| Chart |
+| Bar |
+| Pie |
+| Histogram |
+| Line |
