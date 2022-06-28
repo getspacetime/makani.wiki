@@ -53,6 +53,7 @@ v2 will focus on improving on the existing platform established in v1 and provid
 
 ### Charts
 | Chart |
+| --- |
 | Bar |
 | Pie |
 | Histogram |
